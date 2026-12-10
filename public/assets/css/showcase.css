@@ -1,0 +1,312 @@
+/* =========================================================
+   Website Design Showcase — fictional concept sites
+   Each concept is scoped under .cx-<name> and adapts to the
+   preview width via container queries (container: site).
+   ========================================================= */
+@font-face { font-family: "Archivo"; src: url("../fonts/archivo.woff2") format("woff2"); font-weight: 100 900; font-stretch: 62% 125%; font-display: swap; }
+@font-face { font-family: "DM Serif Display"; src: url("../fonts/dm-serif-display.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Bricolage Grotesque"; src: url("../fonts/bricolage.woff2") format("woff2"); font-weight: 200 800; font-display: swap; }
+
+.cx { min-height: 100%; font-size: 15px; line-height: 1.5; }
+.cx[hidden] { display: none; }
+
+/* ---------- 1. Fernhollow Landscape Co. ---------- */
+.cx-fern { --g: #2F4A30; --g2: #3F5B3A; --cream: #F6F0E2; --tan: #E9DFC6; background: var(--cream); color: #263724; font-family: "DM Serif Display", Georgia, serif; }
+.cx-fern .f-nav { display: flex; align-items: center; gap: 24px; padding: 20px 36px; font-family: "Manrope", sans-serif; font-size: 13px; font-weight: 600; }
+.cx-fern .f-logo { display: flex !important; align-items: center; gap: 8px; font-family: "DM Serif Display", serif; font-size: 22px; font-weight: 400; color: var(--g); margin-right: auto; }
+.cx-fern .f-logo svg { width: 22px; height: 22px; color: #6E8C5E; }
+.cx-fern .f-links { display: flex !important; gap: 22px; color: #55684F; }
+.cx-fern .f-btn { display: inline-block; background: var(--g2); color: #F6F0E2; font-family: "Manrope", sans-serif; font-weight: 700; font-size: 13px; padding: 10px 18px; border-radius: 999px; }
+.cx-fern .f-btn.light { background: var(--cream); color: var(--g); }
+.cx-fern .f-hero { display: grid; grid-template-columns: 1.1fr 1fr; gap: 40px; padding: 30px 36px 50px; align-items: center; }
+.cx-fern .f-copy { display: grid; gap: 18px; }
+.cx-fern .f-kicker { font-family: "Manrope", sans-serif; font-size: 11px; letter-spacing: .18em; text-transform: uppercase; font-weight: 700; color: #7B8B6A; }
+.cx-fern .f-h { font-size: clamp(40px, 7cqi, 64px); line-height: 1; color: var(--g); letter-spacing: -.01em; }
+.cx-fern .f-h i { font-style: italic; color: #7D965F; }
+.cx-fern .f-p { font-family: "Manrope", sans-serif; font-size: 15px; color: #55684F; max-width: 34ch; }
+.cx-fern .f-ctas { display: flex !important; align-items: center; gap: 18px; font-family: "Manrope", sans-serif; }
+.cx-fern .f-link { font-weight: 700; font-size: 13px; color: var(--g); border-bottom: 1px solid currentColor; }
+.cx-fern .f-art { border-radius: 200px 200px 10px 10px; overflow: hidden; aspect-ratio: 6 / 7; }
+.cx-fern .f-art svg { width: 100%; height: 100%; }
+.cx-fern .f-services { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid #DCCFB2; border-bottom: 1px solid #DCCFB2; margin: 0 36px; }
+.cx-fern .f-services > div { padding: 26px 22px 28px 0; display: grid; gap: 8px; align-content: start; }
+.cx-fern .f-services > div + div { padding-left: 22px; border-left: 1px solid #DCCFB2; }
+.cx-fern .f-n { font-family: "Manrope", sans-serif; font-size: 11px; font-weight: 700; color: #9BAA86; }
+.cx-fern .f-t { font-size: 24px; color: var(--g); }
+.cx-fern .f-d { font-family: "Manrope", sans-serif; font-size: 13.5px; color: #5F6F59; }
+.cx-fern .f-season { display: grid; gap: 16px; padding: 44px 36px; }
+.cx-fern .f-st { font-size: 30px; color: var(--g); }
+.cx-fern .f-row { display: grid !important; grid-template-columns: repeat(4, 1fr); gap: 10px; font-family: "Manrope", sans-serif; font-size: 13px; color: #5F6F59; }
+.cx-fern .f-row > span { background: var(--tan); border-radius: 14px; padding: 16px; display: grid; gap: 4px; }
+.cx-fern .f-row b { font-family: "DM Serif Display", serif; font-weight: 400; font-size: 19px; color: var(--g); display: block; }
+.cx-fern .f-cta { background: var(--g); color: var(--cream); margin: 0 36px; border-radius: 22px; padding: 40px; display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+.cx-fern .f-h2 { font-size: 34px; line-height: 1.05; max-width: 14ch; }
+.cx-fern .f-foot { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 30px 36px; font-family: "Manrope", sans-serif; font-size: 12px; color: #7B8B6A; }
+
+/* ---------- 2. Halvorsen Plumbing & Drain ---------- */
+.cx-halv { --red: #D8342B; --ink: #141414; background: #F3F3F0; color: var(--ink); font-family: "Archivo", "Arial Narrow", sans-serif; }
+.h-alert { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; background: #141414; color: #fff; padding: 9px 20px; font-size: 13px; font-family: "Archivo", sans-serif; }
+.h-alert b { color: #FF7A6E; font-weight: 800; }
+.cx-halv .h-nav { display: flex; align-items: center; gap: 24px; background: #fff; padding: 16px 30px; border-bottom: 3px solid var(--red); }
+.cx-halv .h-logo { display: grid !important; line-height: 1; margin-right: auto; }
+.cx-halv .h-logo b { font-size: 24px; font-weight: 900; font-stretch: 80%; letter-spacing: .02em; }
+.cx-halv .h-logo small { font-size: 10px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: var(--red); margin-top: 3px; }
+.cx-halv .h-links { display: flex !important; gap: 20px; font-size: 13px; font-weight: 700; color: #444; }
+.cx-halv .h-call { display: inline-block; background: var(--red); color: #fff; font-weight: 800; font-size: 14px; padding: 11px 18px; border-radius: 4px; }
+.cx-halv .h-hero { display: grid; grid-template-columns: 1.25fr 1fr; gap: 30px; padding: 44px 30px; background: linear-gradient(105deg, #fff 0 58%, #ECECE7 58%); align-items: center; }
+.cx-halv .h-h { display: block; font-size: clamp(38px, 7.2cqi, 66px); line-height: .92; font-weight: 900; font-stretch: 72%; text-transform: uppercase; letter-spacing: -.005em; }
+.cx-halv .h-h em { font-style: normal; color: var(--red); }
+.cx-halv .h-copy ul { list-style: none; padding: 0; margin: 20px 0 0; display: grid; gap: 8px; font-size: 15px; font-weight: 600; }
+.cx-halv .h-copy li::before { content: "✓"; color: var(--red); font-weight: 900; margin-right: 10px; }
+.cx-halv .h-form { background: #fff; border-radius: 8px; padding: 22px; display: grid; gap: 10px; box-shadow: 0 20px 40px -20px rgba(0,0,0,.35); border-top: 5px solid var(--red); }
+.cx-halv .h-ft { font-weight: 900; font-stretch: 85%; font-size: 22px; text-transform: uppercase; }
+.cx-halv .h-in { display: block; border: 1.5px solid #D6D6D0; padding: 11px 12px; border-radius: 4px; color: #888; font-size: 13.5px; }
+.cx-halv .h-sub { display: block; background: var(--red); color: #fff; text-align: center; font-weight: 800; padding: 13px; border-radius: 4px; font-size: 15px; }
+.cx-halv .h-small { display: block; text-align: center; font-size: 12px; color: #666; }
+.cx-halv .h-svc { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; background: #DADAD3; margin: 0; }
+.cx-halv .h-svc > span { display: flex !important; align-items: center; gap: 12px; background: #fff; padding: 24px 22px; font-size: 16px; }
+.cx-halv .h-svc svg { width: 28px; height: 28px; color: var(--red); flex: none; }
+.cx-halv .h-svc b { font-weight: 800; }
+.cx-halv .h-band { display: flex; justify-content: space-between; align-items: center; gap: 18px; flex-wrap: wrap; padding: 34px 30px; background: var(--red); color: #fff; font-size: 26px; font-weight: 900; font-stretch: 78%; text-transform: uppercase; line-height: 1; }
+.cx-halv .h-band .h-call { background: #141414; font-stretch: 100%; text-transform: none; }
+.cx-halv .h-foot { padding: 22px 30px; font-size: 12px; color: #777; background: #141414; }
+
+/* ---------- 3. Northfield Comfort Air ---------- */
+.cx-north { --warm: #E9733A; --cool: #2E8C8A; --ink: #1F2A33; background: #F4F6F5; color: var(--ink); font-family: "Bricolage Grotesque", "Manrope", sans-serif; }
+.cx-north .n-nav { display: flex; align-items: center; gap: 22px; padding: 20px 32px; }
+.cx-north .n-logo { display: flex !important; align-items: center; gap: 8px; font-size: 19px; font-weight: 750; letter-spacing: -.02em; margin-right: auto; }
+.cx-north .n-logo i { display: block; width: 22px; height: 22px; border-radius: 50%; background: conic-gradient(var(--warm) 0 50%, var(--cool) 50%); }
+.cx-north .n-logo b { font-weight: 400; color: #6A7780; margin-left: 4px; }
+.cx-north .n-links { display: flex !important; gap: 20px; font-size: 14px; color: #4A5862; font-weight: 500; }
+.cx-north .n-btn { display: inline-block; background: var(--ink); color: #fff; padding: 11px 18px; border-radius: 12px; font-size: 14px; font-weight: 650; }
+.cx-north .n-btn.ghost { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1.5px #C8D0CD; }
+.cx-north .n-hero { display: grid; grid-template-columns: 1.2fr 1fr; gap: 30px; padding: 40px 32px 56px; align-items: center; }
+.cx-north .n-copy { display: grid; gap: 16px; }
+.cx-north .n-tag { justify-self: start; font-size: 12px; font-weight: 650; padding: 6px 12px; border-radius: 999px; background: #fff; border: 1px solid #DDE3E0; }
+.cx-north .n-h { font-size: clamp(40px, 7.6cqi, 70px); line-height: .95; font-weight: 750; letter-spacing: -.045em; }
+.cx-north .n-p { font-size: 16px; color: #4A5862; max-width: 38ch; }
+.cx-north .n-ctas { display: flex !important; flex-wrap: wrap; gap: 10px; }
+.cx-north .n-dial { display: grid; place-items: center; }
+.cx-north .n-ring { width: min(280px, 100%); aspect-ratio: 1; border-radius: 50%; background: conic-gradient(from 200deg, var(--cool), #8FCFC7, #F7C29A, var(--warm), var(--cool)); display: grid; place-items: center; padding: 18px; position: relative; box-shadow: 0 30px 60px -30px rgba(31,42,51,.5); }
+.cx-north .n-ring::before { content: ""; position: absolute; inset: 18px; border-radius: 50%; background: #F4F6F5; }
+.cx-north .n-temp { position: relative; font-size: 72px; font-weight: 300; letter-spacing: -.05em; line-height: 1; display: block; margin-top: 20px; }
+.cx-north .n-mode { position: relative; display: flex !important; gap: 6px; margin-top: -40px; font-size: 12px; }
+.cx-north .n-mode b { padding: 4px 10px; border-radius: 999px; font-weight: 650; }
+.cx-north .n-mode .w { background: var(--warm); color: #fff; }
+.cx-north .n-mode .c { background: #fff; color: var(--cool); border: 1px solid #CFE3E0; }
+.cx-north .n-cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; padding: 0 32px; }
+.cx-north .n-cards > span { display: grid !important; gap: 8px; align-content: start; background: #fff; border-radius: 18px; padding: 20px; font-size: 13.5px; color: #4A5862; min-height: 150px; }
+.cx-north .n-cards b { font-size: 19px; color: var(--ink); font-weight: 700; letter-spacing: -.02em; display: block; }
+.cx-north .n-cards .warm { background: var(--warm); color: #FFE9DC; } .cx-north .n-cards .warm b { color: #fff; }
+.cx-north .n-cards .cool { background: var(--cool); color: #DDF2EF; } .cx-north .n-cards .cool b { color: #fff; }
+.cx-north .n-plan { margin: 44px 32px 0; padding: 30px; border-radius: 22px; background: var(--ink); color: #fff; display: grid; gap: 18px; }
+.cx-north .n-pt { font-size: 24px; font-weight: 700; letter-spacing: -.03em; }
+.cx-north .n-steps { display: grid !important; grid-template-columns: repeat(3, 1fr); gap: 10px; font-size: 14px; }
+.cx-north .n-steps > span { display: flex !important; align-items: center; gap: 10px; background: rgba(255,255,255,.08); padding: 14px; border-radius: 12px; }
+.cx-north .n-steps i { font-style: normal; width: 26px; height: 26px; border-radius: 50%; background: var(--warm); display: inline-grid !important; place-items: center; font-weight: 700; font-size: 12px; flex: none; }
+.cx-north .n-foot { padding: 30px 32px; font-size: 12px; color: #7A8790; }
+
+/* ---------- 4. Ironworks Auto Service ---------- */
+.cx-iron { --y: #F2C230; background: #121212; color: #EDEDED; font-family: "Archivo", sans-serif; }
+.cx-iron .i-nav { display: flex; align-items: center; gap: 24px; padding: 18px 30px; border-bottom: 1px solid #2A2A2A; }
+.cx-iron .i-logo { display: flex !important; align-items: center; gap: 10px; font-weight: 900; font-stretch: 70%; font-size: 24px; letter-spacing: .04em; margin-right: auto; color: #fff; line-height: .9; }
+.cx-iron .i-logo small { display: block; font-size: 9px; font-stretch: 100%; letter-spacing: .32em; color: var(--y); margin-left: 6px; }
+.cx-iron .i-logo svg { width: 28px; height: 28px; color: var(--y); }
+.cx-iron .i-links { display: flex !important; gap: 22px; font-size: 12px; font-weight: 700; letter-spacing: .12em; color: #A8A8A8; }
+.cx-iron .i-btn { display: inline-block; background: var(--y); color: #121212; font-weight: 900; font-size: 13px; letter-spacing: .08em; padding: 12px 18px; clip-path: polygon(8px 0, 100% 0, calc(100% - 8px) 100%, 0 100%); }
+.cx-iron .i-hero { position: relative; display: grid; gap: 22px; padding: 56px 30px 50px; overflow: hidden; background: radial-gradient(700px 300px at 90% 10%, rgba(242,194,48,.14), transparent 60%); }
+.cx-iron .i-stripe { position: absolute; right: -40px; top: 0; bottom: 0; width: 220px; background: repeating-linear-gradient(-45deg, var(--y) 0 18px, transparent 18px 36px); opacity: .9; clip-path: polygon(40% 0, 100% 0, 60% 100%, 0 100%); }
+.cx-iron .i-h { position: relative; display: block; font-size: clamp(44px, 8.6cqi, 84px); line-height: .88; font-weight: 900; font-stretch: 62%; letter-spacing: .005em; max-width: 12ch; }
+.cx-iron .i-h em { font-style: normal; color: var(--y); }
+.cx-iron .i-p { position: relative; display: block; max-width: 46ch; font-size: 16px; color: #BDBDBD; }
+.cx-iron .i-book { position: relative; display: grid !important; grid-template-columns: repeat(3, 1fr) auto; gap: 8px; background: #1D1D1D; border: 1px solid #2E2E2E; padding: 10px; max-width: 760px; }
+.cx-iron .i-sel { display: block; background: #121212; border: 1px solid #333; padding: 12px; font-size: 13px; color: #9A9A9A; }
+.cx-iron .i-menu { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid #2A2A2A; }
+.cx-iron .i-menu > span { display: grid !important; gap: 4px; padding: 26px 30px; border-right: 1px solid #2A2A2A; border-bottom: 1px solid #2A2A2A; }
+.cx-iron .i-menu i { font-style: normal; font-size: 12px; font-weight: 800; color: var(--y); letter-spacing: .1em; }
+.cx-iron .i-menu b { font-size: 26px; font-weight: 900; font-stretch: 70%; text-transform: uppercase; color: #fff; display: block; line-height: 1; }
+.cx-iron .i-menu small { font-size: 13px; color: #9A9A9A; }
+.cx-iron .i-foot { padding: 24px 30px; font-size: 11px; letter-spacing: .14em; color: #777; font-weight: 700; }
+
+/* ---------- 5. Keel & Beam Builders ---------- */
+.cx-keel { --rust: #B4532A; background: #F2EFE8; color: #1A1A1A; font-family: "Manrope", sans-serif; background-image: linear-gradient(rgba(26,26,26,.05) 1px, transparent 1px), linear-gradient(90deg, rgba(26,26,26,.05) 1px, transparent 1px); background-size: 28px 28px; }
+.cx-keel .k-nav { display: flex; align-items: center; gap: 24px; padding: 22px 34px; border-bottom: 1.5px solid #1A1A1A; background: #F2EFE8; }
+.cx-keel .k-logo { font-family: "Instrument Serif", serif; font-size: 28px; margin-right: auto; letter-spacing: -.01em; }
+.cx-keel .k-logo i { color: var(--rust); }
+.cx-keel .k-links { display: flex !important; gap: 22px; font-size: 13px; font-weight: 600; }
+.cx-keel .k-btn { display: inline-block; border: 1.5px solid #1A1A1A; padding: 10px 18px; font-size: 13px; font-weight: 700; }
+.cx-keel .k-hero { display: grid; grid-template-columns: 1fr 1fr; grid-template-areas: "h h" "p d"; gap: 20px 40px; padding: 48px 34px; align-items: end; }
+.cx-keel .k-h { grid-area: h; display: block; font-family: "Instrument Serif", serif; font-size: clamp(46px, 8.8cqi, 88px); line-height: .92; letter-spacing: -.02em; }
+.cx-keel .k-h i { color: var(--rust); }
+.cx-keel .k-p { grid-area: p; display: block; font-size: 16px; color: #4A4A46; max-width: 40ch; align-self: start; }
+.cx-keel .k-draw { grid-area: d; width: 100%; height: auto; }
+.cx-keel .k-process { display: grid; grid-template-columns: repeat(4, 1fr); margin: 0 34px; border: 1.5px solid #1A1A1A; background: #F2EFE8; }
+.cx-keel .k-process > span { display: grid !important; gap: 6px; padding: 22px 18px; font-size: 13px; color: #55554F; align-content: start; }
+.cx-keel .k-process > span + span { border-left: 1.5px solid #1A1A1A; }
+.cx-keel .k-process i { font-style: normal; font-family: "Instrument Serif", serif; font-size: 34px; color: var(--rust); line-height: 1; display: block; }
+.cx-keel .k-process b { font-size: 16px; color: #1A1A1A; display: block; }
+.cx-keel .k-types { display: flex; flex-wrap: wrap; gap: 8px; padding: 36px 34px; }
+.cx-keel .k-types span { display: inline-block; padding: 10px 16px; border: 1.5px solid #1A1A1A; font-family: "Instrument Serif", serif; font-size: 22px; background: #F2EFE8; }
+.cx-keel .k-types span:first-child { background: #1A1A1A; color: #F2EFE8; }
+.cx-keel .k-foot { padding: 22px 34px; font-size: 12px; border-top: 1.5px solid #1A1A1A; color: #55554F; background: #F2EFE8; }
+
+/* ---------- 6. Halden & Pryce ---------- */
+.cx-hald { --wine: #6B1E2E; background: #F3ECE0; color: #2A1D1F; font-family: "Manrope", sans-serif; }
+.cx-hald .p-nav { display: flex; align-items: center; justify-content: space-between; padding: 24px 40px; border-bottom: 1px solid #DCCFBA; }
+.cx-hald .p-mono { font-family: "DM Serif Display", serif; font-size: 28px; color: var(--wine); letter-spacing: -.02em; }
+.cx-hald .p-mono i { font-style: italic; font-size: 22px; margin: 0 1px; }
+.cx-hald .p-links { display: flex !important; gap: 26px; font-size: 13px; letter-spacing: .04em; color: #6A5A58; }
+.cx-hald .p-hero { display: grid; justify-items: center; text-align: center; gap: 18px; padding: 70px 40px 60px; }
+.cx-hald .p-kick { font-size: 11px; letter-spacing: .24em; text-transform: uppercase; color: #8A6E6A; }
+.cx-hald .p-h { font-family: "DM Serif Display", serif; font-size: clamp(44px, 8cqi, 76px); line-height: 1; color: var(--wine); }
+.cx-hald .p-h i { color: #2A1D1F; }
+.cx-hald .p-p { font-size: 16px; color: #5C4D4B; max-width: 46ch; }
+.cx-hald .p-btn { display: inline-block; margin-top: 8px; background: var(--wine); color: #F3ECE0; padding: 13px 24px; font-size: 14px; font-weight: 600; letter-spacing: .02em; }
+.cx-hald .p-table { margin: 0 40px; border-top: 1px solid var(--wine); }
+.cx-hald .p-table > span { display: grid !important; grid-template-columns: 220px 1fr 30px; gap: 20px; align-items: baseline; padding: 22px 4px; border-bottom: 1px solid #DCCFBA; }
+.cx-hald .p-table b { font-family: "DM Serif Display", serif; font-weight: 400; font-size: 24px; color: var(--wine); }
+.cx-hald .p-table i { font-style: normal; color: #5C4D4B; font-size: 14.5px; }
+.cx-hald .p-table em { font-style: normal; color: var(--wine); text-align: right; }
+.cx-hald .p-quote { display: grid; justify-items: center; gap: 10px; text-align: center; padding: 64px 40px; }
+.cx-hald .p-quote span { font-family: "DM Serif Display", serif; font-style: italic; font-size: 32px; color: var(--wine); max-width: 22ch; line-height: 1.15; }
+.cx-hald .p-quote small { font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: #8A6E6A; }
+.cx-hald .p-foot { padding: 24px 40px; font-size: 12px; color: #F3ECE0; background: var(--wine); }
+
+/* ---------- 7. Brightwell Home Cleaning ---------- */
+.cx-bright { --teal: #0F3D3A; --mint: #C9F0DE; --mint2: #E7F8EF; background: #fff; color: var(--teal); font-family: "Bricolage Grotesque", sans-serif; }
+.cx-bright .b-nav { display: flex; align-items: center; gap: 22px; padding: 18px 30px; }
+.cx-bright .b-logo { display: flex !important; align-items: center; gap: 8px; font-size: 22px; font-weight: 800; letter-spacing: -.04em; margin-right: auto; }
+.cx-bright .b-logo i { display: block; width: 22px; height: 22px; border-radius: 50% 50% 50% 4px; background: #1D6B63; box-shadow: 6px -4px 0 -3px #7ED9B0; }
+.cx-bright .b-links { display: flex !important; gap: 20px; font-size: 14px; font-weight: 500; color: #3C6A66; }
+.cx-bright .b-btn { display: inline-block; background: var(--teal); color: #fff; padding: 11px 20px; border-radius: 999px; font-weight: 650; font-size: 14px; }
+.cx-bright .b-btn.full { display: block; text-align: center; }
+.cx-bright .b-hero { position: relative; display: grid; grid-template-columns: 1.1fr 1fr; gap: 30px; margin: 6px 16px 0; padding: 46px 30px; background: var(--mint); border-radius: 32px; align-items: center; overflow: hidden; }
+.cx-bright .b-copy { position: relative; z-index: 1; display: grid; gap: 16px; }
+.cx-bright .b-h { font-size: clamp(38px, 7cqi, 62px); line-height: .98; font-weight: 800; letter-spacing: -.045em; }
+.cx-bright .b-p { font-size: 16px; color: #2F5F5A; max-width: 36ch; }
+.cx-bright .b-quote { position: relative; z-index: 1; display: grid; gap: 12px; background: #fff; border-radius: 22px; padding: 22px; box-shadow: 0 24px 50px -26px rgba(15,61,58,.5); }
+.cx-bright .b-qt { font-weight: 750; font-size: 18px; }
+.cx-bright .b-step { display: flex !important; justify-content: space-between; align-items: center; font-size: 14px; font-weight: 500; padding-bottom: 10px; border-bottom: 1px solid #E3EFEA; }
+.cx-bright .b-ctr { display: inline-flex !important; align-items: center; gap: 12px; font-weight: 700; }
+.cx-bright .b-ctr i { font-style: normal; display: inline-grid !important; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--mint2); color: var(--teal); font-weight: 800; }
+.cx-bright .b-freq { display: grid !important; grid-template-columns: repeat(3, 1fr); gap: 6px; font-size: 12px; font-weight: 600; text-align: center; }
+.cx-bright .b-freq span { padding: 8px 4px; border-radius: 10px; background: var(--mint2); display: block; }
+.cx-bright .b-freq .on { background: var(--teal); color: #fff; }
+.cx-bright .b-bub { position: absolute; border-radius: 50%; background: radial-gradient(circle at 30% 30%, #fff, rgba(255,255,255,.2) 60%, rgba(255,255,255,.05)); border: 1px solid rgba(255,255,255,.7); display: block; }
+.cx-bright .b1 { width: 120px; height: 120px; right: 42%; bottom: -40px; }
+.cx-bright .b2 { width: 54px; height: 54px; left: 46%; top: 20px; }
+.cx-bright .b3 { width: 30px; height: 30px; left: 8%; bottom: 24px; }
+.cx-bright .b-rooms { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; padding: 34px 30px; }
+.cx-bright .b-rooms > span { display: grid !important; gap: 6px; padding: 18px; border-radius: 18px; background: var(--mint2); font-size: 13px; color: #2F5F5A; }
+.cx-bright .b-rooms b { font-size: 18px; color: var(--teal); font-weight: 750; display: block; }
+.cx-bright .b-foot { padding: 22px 30px 30px; font-size: 12px; color: #5D8580; }
+
+/* ---------- Concept container queries (mobile preview & small screens) ---------- */
+@container site (max-width: 600px) {
+  .cx { font-size: 14px; }
+  .cx-fern .f-nav, .cx-halv .h-nav, .cx-north .n-nav, .cx-iron .i-nav, .cx-keel .k-nav, .cx-bright .b-nav { padding: 14px 18px; gap: 12px; }
+  .cx-fern .f-links, .cx-halv .h-links, .cx-north .n-links, .cx-iron .i-links, .cx-keel .k-links, .cx-hald .p-links, .cx-bright .b-links { display: none !important; }
+  .cx-fern .f-nav .f-btn, .cx-north .n-nav .n-btn, .cx-bright .b-nav .b-btn, .cx-keel .k-btn { font-size: 12px; padding: 8px 12px; }
+  .cx-iron .i-nav .i-btn { font-size: 11px; padding: 9px 12px; }
+  .cx-halv .h-call { font-size: 12px; padding: 9px 12px; }
+  .cx-fern .f-hero, .cx-halv .h-hero, .cx-north .n-hero, .cx-bright .b-hero { grid-template-columns: 1fr; padding: 24px 18px 32px; }
+  .cx-fern .f-art { order: -1; aspect-ratio: 4 / 3; border-radius: 140px 140px 10px 10px; }
+  .cx-fern .f-services { grid-template-columns: 1fr; margin: 0 18px; }
+  .cx-fern .f-services > div + div { padding-left: 0; border-left: 0; border-top: 1px solid #DCCFB2; }
+  .cx-fern .f-season { padding: 30px 18px; }
+  .cx-fern .f-row { grid-template-columns: 1fr 1fr; }
+  .cx-fern .f-cta { margin: 0 18px; padding: 26px; }
+  .cx-fern .f-h2 { font-size: 28px; }
+  .cx-fern .f-foot { padding: 22px 18px; }
+  .cx-halv .h-hero { background: #fff; }
+  .cx-halv .h-svc { grid-template-columns: 1fr 1fr; }
+  .cx-halv .h-svc > span { padding: 16px 14px; font-size: 14px; }
+  .cx-halv .h-band { font-size: 22px; padding: 26px 18px; }
+  .cx-north .n-dial { order: -1; }
+  .cx-north .n-ring { width: 200px; }
+  .cx-north .n-temp { font-size: 54px; }
+  .cx-north .n-cards { grid-template-columns: 1fr 1fr; padding: 0 18px; }
+  .cx-north .n-cards > span { min-height: 0; }
+  .cx-north .n-plan { margin: 28px 18px 0; padding: 22px; }
+  .cx-north .n-steps { grid-template-columns: 1fr; }
+  .cx-iron .i-hero { padding: 36px 18px; }
+  .cx-iron .i-stripe { width: 120px; opacity: .5; }
+  .cx-iron .i-book { grid-template-columns: 1fr; }
+  .cx-iron .i-menu { grid-template-columns: 1fr 1fr; }
+  .cx-iron .i-menu > span { padding: 18px; }
+  .cx-iron .i-menu b { font-size: 20px; }
+  .cx-keel .k-hero { grid-template-columns: 1fr; grid-template-areas: "h" "p" "d"; padding: 30px 18px; }
+  .cx-keel .k-process { grid-template-columns: 1fr 1fr; margin: 0 18px; }
+  .cx-keel .k-process > span:nth-child(3) { border-left: 0; }
+  .cx-keel .k-process > span:nth-child(n+3) { border-top: 1.5px solid #1A1A1A; }
+  .cx-keel .k-types { padding: 26px 18px; }
+  .cx-keel .k-types span { font-size: 18px; }
+  .cx-hald .p-nav { padding: 18px; }
+  .cx-hald .p-hero { padding: 44px 18px; }
+  .cx-hald .p-table { margin: 0 18px; }
+  .cx-hald .p-table > span { grid-template-columns: 1fr 20px; gap: 4px 10px; }
+  .cx-hald .p-table i { grid-column: 1; grid-row: 2; }
+  .cx-hald .p-table em { grid-row: 1 / 3; grid-column: 2; align-self: center; }
+  .cx-hald .p-quote { padding: 44px 18px; }
+  .cx-hald .p-quote span { font-size: 26px; }
+  .cx-bright .b-hero { margin: 0 10px; border-radius: 24px; }
+  .cx-bright .b-rooms { grid-template-columns: 1fr 1fr; padding: 24px 18px; }
+}
+
+/* =========================================================
+   Before / After demonstration
+   ========================================================= */
+/* Outdated site */
+.od { width: 100%; height: 100%; background: #C0C0C0; font-family: "Times New Roman", Times, serif; color: #000; font-size: 13px; overflow: hidden; }
+.od-banner { display: grid; justify-items: center; gap: 2px; background: #000080; color: #FFFF00; padding: 14px 10px; text-align: center; border-bottom: 4px ridge #808080; }
+.od-title { font-family: "Comic Sans MS", "Comic Sans", "Chalkboard SE", cursive; font-size: 22px; font-weight: 700; text-shadow: 2px 2px #FF0000; }
+.od-sub { font-style: italic; color: #fff; font-size: 12px; }
+.od-nav { background: #E0E0E0; text-align: center; padding: 5px; font-size: 12px; color: #000; border-bottom: 1px solid #808080; }
+.od u { color: #0000EE; }
+.od-body { display: grid; grid-template-columns: 150px 1fr; gap: 0; }
+.od-side { display: grid; align-content: start; gap: 6px; background: #FFFFCC; padding: 10px; border-right: 2px groove #808080; font-size: 12px; min-height: 480px; }
+.od-counter { margin-top: 16px; font-family: "Courier New", monospace; background: #000; color: #0F0; padding: 3px 5px; font-size: 11px; display: block; }
+.od-main { display: grid; align-content: start; gap: 10px; padding: 12px 16px; background: #fff; }
+.od-welcome { font-size: 24px; color: #FF0000; font-weight: 700; text-align: center; font-family: "Comic Sans MS", "Comic Sans", cursive; }
+.od-text { font-size: 12px; line-height: 1.35; text-align: justify; color: #333; }
+.od-img { display: grid; place-items: center; width: 140px; height: 90px; background: #DDD; border: 2px inset #999; font-size: 11px; color: #777; justify-self: center; }
+.od-call { color: #008000; font-weight: 700; font-size: 15px; text-align: center; }
+.od-best { font-size: 10px; color: #808080; text-align: center; }
+
+/* Modern site */
+.nw { width: 100%; height: 100%; background: #FBFAF7; color: #1E2A2B; font-family: "Manrope", sans-serif; overflow: hidden; }
+.nw-nav { display: flex; align-items: center; gap: 18px; padding: 16px 28px; border-bottom: 1px solid #ECE8E0; background: #fff; }
+.nw-logo { display: grid; grid-template-columns: 28px auto; column-gap: 9px; align-items: center; font-weight: 800; font-size: 18px; margin-right: auto; letter-spacing: -.02em; line-height: 1.05; }
+.nw-logo i { grid-row: span 2; width: 28px; height: 28px; border-radius: 8px; background: linear-gradient(135deg, #E9733A 50%, #1F5E5B 50%); display: block; }
+.nw-logo small { display: block; font-size: 10px; font-weight: 600; color: #6B7576; letter-spacing: .04em; }
+.nw-links { display: flex; gap: 18px; font-size: 13.5px; font-weight: 600; color: #4D5859; }
+.nw-phone { font-weight: 750; font-size: 14px; }
+.nw-btn { display: inline-block; background: #1F5E5B; color: #fff; padding: 10px 16px; border-radius: 10px; font-weight: 700; font-size: 13.5px; }
+.nw-btn.lg { padding: 13px 20px; font-size: 15px; }
+.nw-btn.full { display: block; text-align: center; }
+.nw-hero { display: grid; grid-template-columns: 1.25fr 1fr; gap: 32px; padding: 44px 28px 36px; align-items: center; background: radial-gradient(600px 300px at 90% 0%, rgba(233,115,58,.12), transparent 60%); }
+.nw-hero > div:first-child { display: grid; gap: 16px; }
+.nw-tag { justify-self: start; font-size: 12px; font-weight: 700; color: #1F5E5B; background: #E3EFEC; padding: 6px 12px; border-radius: 999px; }
+.nw-h { font-size: clamp(34px, 5.4cqi, 54px); line-height: 1; font-weight: 800; letter-spacing: -.04em; }
+.nw-p { font-size: 16px; color: #4D5859; max-width: 40ch; }
+.nw-ctas { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.nw-ghost { font-weight: 700; font-size: 15px; padding: 12px 16px; border-radius: 10px; box-shadow: inset 0 0 0 1.5px #D3CEC4; }
+.nw-card { display: grid; gap: 9px; background: #fff; border-radius: 16px; padding: 20px; box-shadow: 0 24px 50px -24px rgba(30,42,43,.35); }
+.nw-ct { font-weight: 800; font-size: 17px; }
+.nw-in { display: block; border: 1px solid #E1DCD2; border-radius: 9px; padding: 10px 12px; font-size: 13px; color: #8A9293; }
+.nw-svcs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; padding: 0 28px 28px; }
+.nw-svcs span { display: grid; gap: 4px; background: #fff; border: 1px solid #ECE8E0; border-radius: 14px; padding: 16px; font-size: 13px; color: #5D6768; }
+.nw-svcs b { font-size: 15px; color: #1E2A2B; }
+
+@container (max-width: 640px) {
+  .od-body { grid-template-columns: 90px 1fr; }
+  .od-title { font-size: 15px; }
+  .od-welcome { font-size: 18px; }
+  .od-side { font-size: 10px; padding: 6px; }
+  .nw-nav { padding: 12px 16px; gap: 10px; }
+  .nw-links, .nw-phone { display: none; }
+  .nw-hero { grid-template-columns: 1fr; padding: 24px 16px; gap: 18px; }
+  .nw-card { display: none; }
+  .nw-svcs { grid-template-columns: 1fr; padding: 0 16px 16px; }
+  .nw-svcs span:nth-child(n+3) { display: none; }
+}

@@ -1,0 +1,3 @@
+# Indexing disabled until the production site is approved. See README.
+User-agent: *
+Disallow: /
