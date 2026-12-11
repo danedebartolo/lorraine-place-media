@@ -61,7 +61,7 @@ Indexing is **disabled by default** on every deploy. To launch:
 
 Only production deploys with that variable get a crawlable `robots.txt` (with sitemap). Deploy previews and branch deploys always get `Disallow: /` plus an `X-Robots-Tag: noindex` header.
 
-After launch, submit `https://lorraineplacemedia.com/sitemap.xml` in Google Search Console.
+After launch, submit `https://www.lorraineplacemedia.com/sitemap.xml` in Google Search Console.
 
 ## 5. The inquiry form
 

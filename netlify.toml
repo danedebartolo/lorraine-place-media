@@ -27,10 +27,5 @@
   [headers.values]
     Cache-Control = "public, max-age=604800"
 
-# Redirect the netlify.app address and www to the primary domain once it is live.
-# Uncomment after lorraineplacemedia.com is connected in Netlify.
-# [[redirects]]
-#   from = "https://www.lorraineplacemedia.com/*"
-#   to = "https://lorraineplacemedia.com/:splat"
-#   status = 301
-#   force = true
+# Primary domain is www.lorraineplacemedia.com (set in Netlify → Domain management).
+# Netlify redirects lorraineplacemedia.com and the netlify.app address to it automatically.

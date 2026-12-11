@@ -14,7 +14,7 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..', 'public');
 const context = process.env.CONTEXT || 'local';
 const allow = context === 'production' && String(process.env.ALLOW_INDEXING).toLowerCase() === 'true';
 
-const robotsAllow = `User-agent: *\nAllow: /\n\nSitemap: https://lorraineplacemedia.com/sitemap.xml\n`;
+const robotsAllow = `User-agent: *\nAllow: /\n\nSitemap: https://www.lorraineplacemedia.com/sitemap.xml\n`;
 const robotsBlock = `# Indexing disabled for this deploy (context: ${context}).\nUser-agent: *\nDisallow: /\n`;
 
 writeFileSync(join(root, 'robots.txt'), allow ? robotsAllow : robotsBlock);
