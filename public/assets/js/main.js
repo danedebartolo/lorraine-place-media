@@ -650,7 +650,11 @@
           if (!res.ok) throw new Error('HTTP ' + res.status);
           form.hidden = true;
           successBox.hidden = false;
-          successBox.focus();
+          successBox.focus({ preventScroll: true });
+          // The form collapses into the shorter thank-you, so bring it back into view.
+          requestAnimationFrame(function () {
+            (formCard || successBox).scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'center' });
+          });
         })
         .catch(function () {
           clearTimeout(to);
