@@ -148,8 +148,8 @@ ul[role="list"], ol { list-style: none; padding: 0; }
 .menu-icon span:last-child { top: 8px; }
 .menu-toggle[aria-expanded="true"] .menu-icon span:first-child { top: 4px; transform: rotate(45deg); }
 .menu-toggle[aria-expanded="true"] .menu-icon span:last-child { top: 4px; transform: rotate(-45deg); }
-/* The header's backdrop-filter makes it the containing block for fixed children, so give the menu an explicit viewport height. */
-.mobile-menu { position: fixed; inset: var(--header-h) 0 auto 0; height: calc(100vh - var(--header-h)); height: calc(100dvh - var(--header-h)); background: var(--ink); padding: 24px var(--pad) 40px; overflow-y: auto; z-index: 99; }
+/* Lives outside <header> so the header's backdrop-filter can't shrink it. */
+.mobile-menu { position: fixed; z-index: 99; inset: var(--header-h) 0 auto 0; height: calc(100vh - var(--header-h)); height: calc(100dvh - var(--header-h)); background: var(--ink); padding: 24px var(--pad) 40px; overflow-y: auto; z-index: 99; }
 .mobile-menu ul { list-style: none; padding: 0; margin: 0 0 28px; }
 .mobile-menu li { border-bottom: 1px solid var(--line-light); }
 .mobile-menu li a { display: flex; justify-content: space-between; align-items: baseline; padding: 16px 0; text-decoration: none; font-family: var(--serif); font-weight: 800; font-stretch: 112%; font-size: 1.7rem; color: #fff; }
